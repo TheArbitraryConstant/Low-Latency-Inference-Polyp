@@ -1,0 +1,12 @@
+# Ignore virtual environments
+cameraVenv/
+
+# Ignore these subdirectories
+MinimumVideoLatency
+dataFiles
+Images
+
+# Bytecode and system files
+__pycache__/
+*.pyc
+.DS_Store

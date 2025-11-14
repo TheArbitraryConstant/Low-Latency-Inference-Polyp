@@ -1,0 +1,8 @@
+{
+  "task": "detect",
+  "device": "GPU",
+  "backend": "openvino",
+  "format": "openvino",
+  "nms": true,
+  "fp16": false
+}
